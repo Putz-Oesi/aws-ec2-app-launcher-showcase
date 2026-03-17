@@ -1,0 +1,8 @@
+backup/
+*.zip
+*.pem
+*.key
+.env
+.env.*
+*.log
+__pycache__/
